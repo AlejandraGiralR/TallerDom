@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  margin: 0;
+}
+
+#myBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 4px;
+}
+
+#myBtn:hover {
+  background-color: #555;
+}
+
+/* Estilo inicial del menú */
+#menu {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 30px;
+  background-color: black;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+</style>
+</head>
+<body>
+
+<button id="myBtn" title="Go to top">Top</button>
+
+<div id="menu">Scroll Down</div>
+
+<div style="background-color:lightgrey;padding:30px 30px 2500px">
+  Este ejemplo demuestra cómo crear un botón "scroll to top" que se hace visible 
+  <strong>cuando el usuario empieza a desplazarse en la página</strong>.
+</div>
+
+<script src="nueve.js"> </script>
+
+</body>
+</html>
